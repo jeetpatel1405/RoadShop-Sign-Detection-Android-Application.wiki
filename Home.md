@@ -1,8 +1,7 @@
 Welcome to the RoadShop-Sign-Detection-Android-Application wiki!
 
-- [Failure of Android](./android-failure)
+- [Errors faced during App dev and Debugging steps](./android-failure)
 - [Creating and running Streamlit Web Appp](./Streamlit-webapp)
-- [Model Training](./Model-Training)
 
 
 
