@@ -2,15 +2,15 @@
 Visually impaired individuals face challenges when navigating roads due to the lack of clear signage and potential hazards. This solution uses a computer vision model to detect road signs in real time and provide verbal feedback about the detected sign, enhancing mobility and safety for users. The app is designed to help users identify road signs, their location, and any other relevant information, assisting them in making informed decisions while traveling.
 
 ### Table of Contents
-1. Execution Instructions
-2. Code Description
-3. Testing
-4. Comments
-5. YouTube Video
+1. [Execution Instructions](#execution-instructions)
+2. [Code Description](#code-description)
+3. [Testing](#testing)
+4. [Comments](#comments)
+5. [YouTube Video](#youtube-video)
 
 ---
 
-### 1. Execution Instructions
+### Execution Instructions
 
 #### Steps to Set Up and Run the Application:
 
@@ -32,7 +32,7 @@ Visually impaired individuals face challenges when navigating roads due to the l
 
 5. Screenshot 1.4 (Android application running on android studio)
 
-### 2. Code Description
+### Code Description
 
 #### 1. **AndroidManifest.xml**
 
@@ -101,17 +101,17 @@ This folder contains the TensorFlow Lite model files used for detecting road sig
 
 ---
 
-### 3. Testing
+### Testing
 
 To test the application:
 
-1. Install the app on your Android device.
+1. Launch the app on your Android device.
 2. Ensure the required permissions (Camera and Microphone) are granted.
-3. Open the app, and point the camera at road signs.
-4. The app will detect road signs and announce them through Text-to-Speech.
-5. You can toggle GPU usage for faster detection by using the provided button.
+3. Open the app, and point the camera at the roadshop or traffic or advertisement signs.
+4. The app will detect road signs and announce them through Text-to-Speech along with its confidence value
 
-Starting Application
+
+Starting the Application
 
 <img width="200" src="https://github.com/user-attachments/assets/c7b9f0a0-ba69-4754-80b9-34951feaaa2e">
 
@@ -126,14 +126,14 @@ Output:
 
 ---
 
-### 4. Comments
+### Comments
 
 
 Overall, the app is a great initiative for visually impaired users, with its real-time road sign detection and Text-to-Speech feedback. However, there are some areas for improvement, such as better error handling, optimization of frame resolution for faster processing, and reducing code redundancy. Adding user interface enhancements, like visual feedback during detection and a pause/resume button, would improve usability. Additionally, testing edge cases and expanding documentation would make the code more robust and maintainable. With these improvements, the app could be even more efficient and user-friendly.
 
 ---
 
-### 5. YouTube Video
+### YouTube Video
 
 Check out the demonstration video of the Road Sign Detection app in action:
 
